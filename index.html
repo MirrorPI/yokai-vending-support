@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="theme-color" content="#19172e" />
+  <title>요괴자판기 · iOS 지원 및 개인정보 안내 | 妖怪の自販機 | Yokai Vending Machine</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #f7f4ff; background: #19172e; font: 1rem/1.7 system-ui, sans-serif; overflow-wrap: anywhere; }
+    main { max-width: 44rem; margin: auto; padding: 1.5rem clamp(1rem, 5vw, 2.5rem) 4rem; }
+    h1, h2, h3 { line-height: 1.35; text-wrap: balance; }
+    h1 { margin: .3rem 0 1rem; font-size: clamp(1.6rem, 5vw, 2.1rem); }
+    section h2 { font-size: 1.45rem; }
+    main > article h2, h3 { margin: 1.6rem 0 .4rem; color: #ffe1a3; font-size: 1.1rem; }
+    p { margin: .5rem 0 1rem; }
+    ol { padding-inline-start: 1.5rem; }
+    li + li { margin-top: .6rem; }
+    a { color: #a3ebdf; text-underline-offset: .25em; }
+    a:focus-visible { outline: .2rem solid #ffda8a; outline-offset: .25rem; }
+    nav:not([hidden]) { display: flex; flex-wrap: wrap; gap: .5rem; }
+    nav[hidden] { display: none; }
+    nav a, .email { display: inline-block; min-height: 2.75rem; padding: .55rem .9rem; border-radius: .6rem; background: #302d4d; }
+    /* Keep all translations readable in older browsers. The app opens a language fragment. */
+    body:has(article[lang="ko"]:target) article:not([lang="ko"]),
+    body:has(article[lang="ja"]:target) article:not([lang="ja"]),
+    body:has(article[lang="en"]:target) article:not([lang="en"]),
+    body:has(article:target) a[href="#privacy"] { display: none; }
+    body:has(article[lang="ko"]:target) nav a[lang="ko"],
+    body:has(article[lang="ja"]:target) nav a[lang="ja"],
+    body:has(article[lang="en"]:target) nav a[lang="en"] { background: #ffe1a3; color: #241d33; text-decoration: none; font-weight: 650; }
+    .email { max-width: 100%; font-weight: 650; }
+    article a:not([href]) { -webkit-user-select: text; user-select: text; }
+    article { padding: 1.25rem 0; scroll-margin-top: 7rem; }
+    section { border-top: 1px solid #544e77; padding-top: 1.5rem; scroll-margin-top: 1rem; }
+    article:lang(ko) { word-break: keep-all; }
+  </style>
+</head>
+<body>
+<main id="support">
+  <nav aria-label="언어 / 言語 / Language">
+    <a lang="ko" href="#ko">한국어</a>
+    <a lang="ja" href="#ja">日本語</a>
+    <a lang="en" href="#en">English</a>
+    <a href="#privacy">개인정보 · <span lang="ja">プライバシー</span> · <span lang="en">Privacy</span></a>
+  </nav>
+
+  <article id="ko" lang="ko">
+    <h1>요괴자판기 · iOS 지원</h1>
+    <p><a href="#privacy-ko">개인정보 처리 안내</a></p>
+    <h2>오류 제보와 문의</h2>
+    <p>요괴자판기 운영자에게 기기 모델, iOS 또는 iPadOS 버전, 앱 버전과 문제가 생긴 화면 및 동작을 알려 주세요. 진행 기록이 보이지 않으면 앱을 삭제하기 전에 문의해 주세요.</p>
+    <a class="email" href="mailto:mirrorpi1999@gmail.com">mirrorpi1999@gmail.com</a>
+    <p>비밀번호와 인증번호는 보내지 마세요. 화면을 첨부할 때는 다른 사람의 이름과 이메일 등 불필요한 정보를 가려 주세요.</p>
+    <h2>새 기기에서 이어 하기</h2>
+    <p>Apple 계정에 로그인해도 게임 기록이 자동으로 옮겨지지 않아요. 두 기기에서 같은 Game Center 계정과 같은 iCloud 계정을 사용하고 iCloud Drive를 켜세요.</p>
+    <ol>
+      <li>기존 기기의 게임 설정에서 <strong>Game Center 연결</strong>을 누른 뒤 <strong>새 백업 만들기</strong>를 선택하세요. 저장 완료 메시지를 확인하세요. <strong>자동 백업</strong>을 켜면 게임을 다시 열 때 백업용으로 연결하고, 기록이 바뀌면 이 기기 전용 백업 두 개를 번갈아 갱신해요. 기기를 바꾸기 전에 마지막 백업 시간을 확인하세요.</li>
+      <li>새 기기의 게임 설정에서 Game Center에 연결하고 <strong>백업 목록</strong>에서 날짜를 확인하세요. 원하는 백업을 누르고 <strong>촬영 횟수와 물건 수량 보기</strong>에서 요괴별 촬영 횟수와 물건별 수량을 확인하세요.</li>
+      <li><strong>덮어쓰기</strong>를 누르면 새 기기의 해당 기록이 교체됩니다. 교체 전에 현재 기록을 iCloud에 따로 백업해요. 이 백업에 실패하면 복원을 멈춰요.</li>
+    </ol>
+    <p>엽전 잔액과 진행 중인 판은 이전되지 않아요. 예전 개인 사진이 있는 저장본은 백업이 제한될 수 있어요.</p>
+  </article>
+
+  <article id="ja" lang="ja">
+    <h1>妖怪の自販機 · iOSサポート</h1>
+    <p><a href="#privacy-ja">プライバシーについて</a></p>
+    <h2>不具合の報告・お問い合わせ</h2>
+    <p>端末の機種、iOSまたはiPadOSのバージョン、アプリのバージョン、問題が起きた画面と操作を妖怪の自販機の運営者にお知らせください。記録が見当たらない場合は、アプリを削除する前にご相談ください。</p>
+    <a class="email" href="mailto:mirrorpi1999@gmail.com">mirrorpi1999@gmail.com</a>
+    <p>パスワードや認証コードは送らないでください。画面の画像を添付する際は、他の方の名前やメールアドレスなど、不要な情報を隠してください。</p>
+    <h2>新しい端末に引き継ぐには</h2>
+    <p>Apple Accountにサインインするだけでは、ゲームの記録は自動的に移りません。両方の端末でGame CenterとiCloudにそれぞれ同じアカウントでサインインし、iCloud Driveをオンにしてください。</p>
+    <ol>
+      <li>元の端末でゲームの設定を開き、<strong>「Game Centerに接続」</strong>から<strong>「バックアップ」</strong>を選びます。保存が完了したことをご確認ください。<strong>「自動バックアップ」</strong>をオンにすると、次回の起動時からバックアップ用に自動で接続し、進行状況に変化があると、この端末専用の2つの保存先に交互に記録します。機種変更前に最終バックアップ日時をご確認ください。</li>
+      <li>新しい端末でもゲームの設定からGame Centerに接続し、<strong>「一覧を見る」</strong>で日時をご確認ください。バックアップを選んで<strong>「撮影回数と持ち物の数を見る」</strong>を開くと、妖怪ごとの撮影回数と持ち物の数を確認できます。</li>
+      <li><strong>「上書きして復元」</strong>を選ぶと、新しい端末の該当する記録が置き換わります。上書きの前に現在の記録を別途iCloudに保存します。保存できなかった場合は復元を中止します。</li>
+    </ol>
+    <p>古銭の残高とプレイ中のゲームは引き継げません。以前の個別の写真を含むデータは、バックアップできない場合があります。</p>
+  </article>
+
+  <article id="en" lang="en">
+    <h1>Yokai Vending Machine · iOS support</h1>
+    <p><a href="#privacy-en">Privacy policy</a></p>
+    <h2>Report a problem or ask a question</h2>
+    <p>Email the game operator with your device model, iOS or iPadOS version, app version, and what you saw and did on the screen. If your progress is missing, contact us before deleting the app.</p>
+    <a class="email" href="mailto:mirrorpi1999@gmail.com">mirrorpi1999@gmail.com</a>
+    <p>Never send passwords or verification codes. If you attach a screenshot, hide unnecessary details such as other players’ names and email addresses.</p>
+    <h2>Move your progress to a new device</h2>
+    <p>Signing in to your Apple Account alone does not transfer progress. Use the same Game Center and iCloud accounts on both devices and turn on iCloud Drive.</p>
+    <ol>
+      <li>In the game settings on your old device, tap <strong>Connect Game Center</strong>, then <strong>Back up now</strong>. Wait for confirmation. If you turn on <strong>Automatic backup</strong>, the app reconnects for backups on launch and alternates between two saves for this device as progress changes. Check the last backup time before changing devices.</li>
+      <li>In the game settings on your new device, connect to Game Center and tap <strong>View backups</strong>. Check the date. Select a backup, then <strong>View photo and item counts</strong> to see each species and the quantity of each item.</li>
+      <li><strong>Overwrite</strong> replaces the corresponding records on the new device. The app first saves your current progress separately to iCloud. If that backup fails, the restore stops.</li>
+    </ol>
+    <p>Your coin balance and rounds in progress do not transfer. Older saves containing individual photos may be ineligible for backup.</p>
+  </article>
+
+  <section id="privacy" aria-label="개인정보 / プライバシー / Privacy">
+    <nav aria-label="개인정보 안내 언어 / プライバシーの言語 / Privacy language">
+      <a lang="ko" href="#privacy-ko">한국어</a>
+      <a lang="ja" href="#privacy-ja">日本語</a>
+      <a lang="en" href="#privacy-en">English</a>
+    </nav>
+
+    <article id="privacy-ko" lang="ko">
+      <h2>요괴자판기 · iOS 개인정보 처리 안내</h2>
+      <h3>기기에 저장되는 정보</h3>
+      <p>앱은 이어서 플레이할 수 있도록 도감, 게임 속 사진과 물건, 최근 방문 기록과 시각, 설정, 미니게임 기록을 기기에 저장합니다. 게임 속 촬영은 기기의 카메라나 사진 보관함을 사용하지 않습니다. 앱을 삭제하면 백업하지 않은 진행 상황이 사라질 수 있습니다.</p>
+      <p>웹 계정과 앱의 기록은 분리됩니다. 앱은 운영자의 웹 게임 서버로 기록을 전송하지 않으며, 웹 이용 통계를 수집하거나 광고 목적으로 다른 앱과 웹사이트의 활동을 추적하지 않습니다.</p>
+      <h3>Game Center 순위표</h3>
+      <p>연결하지 않아도 플레이할 수 있습니다. 직접 연결하면 앱은 Apple에서 제공하는 플레이어 식별자로 계정을 구분하고 표시 이름을 보여 줍니다. 연결 중에는 새로 완주한 미니게임의 유효 기록을 Apple 순위표에 보냅니다. 도감은 직접 등록할 때 촬영한 요괴의 종류 수만 보냅니다. 기존 기기 기록과 복원한 기록은 자동으로 순위표에 보내지 않습니다. 다른 플레이어가 순위표에서 표시 이름과 기록을 볼 수 있습니다.</p>
+      <h3>iCloud 백업</h3>
+      <p>직접 백업을 만들거나 자동 백업을 켜거나 복원을 확인하면 앱은 도감, 게임 사진 참조와 촬영 횟수, 물건별 수량, 최근 방문 내역, 설정과 개인 기록을 Apple의 게임 저장 기능을 통해 iCloud에 저장합니다. 앱은 플레이어별로 백업을 구분하며, 자동 백업을 위해 설치별 임의 식별자와 계정 일치 확인용 값을 기기에 보관합니다. 설정에서 자동 백업을 꺼도 이미 저장한 백업은 유지됩니다. Game Center와 iCloud의 데이터는 기기 기록과 별도로 관리됩니다. 앱에는 Apple에 저장된 순위표 기록이나 백업을 삭제하는 기능이 없습니다.</p>
+      <h3>개인정보 문의</h3>
+      <p>운영자는 Google의 Gmail로 문의를 받고 발신 주소와 문의 내용, 첨부 자료를 사용해 문제를 확인하고 답변합니다. 운영자의 문의 처리 기준에 따라 처리와 답변, 진행 중인 이의 검토가 끝나면 불필요한 자료를 파기합니다.</p>
+      <p>문의 자료의 열람·정정·삭제 요청은 <a href="mailto:mirrorpi1999@gmail.com">mirrorpi1999@gmail.com</a>으로 보내 주세요.</p>
+      <a href="#ko">지원 안내로 돌아가기</a>
+    </article>
+
+    <article id="privacy-ja" lang="ja">
+      <h2>妖怪の自販機 · iOSのプライバシーについて</h2>
+      <h3>端末に保存する情報</h3>
+      <p>ゲームを再開できるように、図鑑、ゲーム内の写真、持ち物、最近の訪問記録と時刻、設定、ミニゲームの記録を端末に保存します。ゲーム内の撮影には端末のカメラや写真ライブラリを使いません。アプリを削除すると、バックアップしていない記録が失われることがあります。</p>
+      <p>ウェブ版のアカウントとアプリの記録は別々です。アプリは運営者のウェブ版ゲームサーバーに記録を送信しません。ウェブ版の利用統計の収集や、広告を目的とした他のアプリやサイトでの行動の追跡も行いません。</p>
+      <h3>Game Centerのランキング</h3>
+      <p>接続せずに遊べます。自分で接続すると、アプリはAppleから提供されるプレイヤー識別子でアカウントを区別し、表示名を画面に表示します。接続中にクリアしたミニゲームの有効な記録をAppleのランキングに送信します。図鑑は手動で登録したときに、撮影した妖怪の種類数だけを送ります。端末にあった過去の記録や復元した記録が自動で送信されることはありません。ランキングでは、他のプレイヤーに表示名と記録が見えることがあります。</p>
+      <h3>iCloudのバックアップ</h3>
+      <p>手動でのバックアップ時、自動バックアップがオンのとき、または復元を確定したときに、Appleのゲーム保存機能を使って、図鑑、ゲーム内の写真の参照情報と撮影回数、持ち物の種類と数、最近の訪問記録、設定、自己記録をiCloudに保存します。バックアップはプレイヤーごとに分けて管理します。自動バックアップのため、インストール時に生成したランダムな識別子とアカウントの照合用の値を端末に保存します。設定で自動バックアップをオフにしても保存済みのデータは残ります。Game CenterとiCloudのデータは端末の記録とは別に管理されます。Appleに保存されたランキングの記録やバックアップを削除する機能はアプリ内にありません。</p>
+      <h3>プライバシーに関するお問い合わせ</h3>
+      <p>運営者はGoogleのGmailでお問い合わせを受け付け、送信元アドレス、本文、添付資料を調査と回答に利用します。運営者の対応方針に従い、処理と回答、進行中の異議申し立ての審査が終了した後、不要な資料を削除します。</p>
+      <p>お問い合わせ資料の開示・訂正・削除のご依頼は<a href="mailto:mirrorpi1999@gmail.com">mirrorpi1999@gmail.com</a>へお送りください。</p>
+      <a href="#ja">サポートに戻る</a>
+    </article>
+
+    <article id="privacy-en" lang="en">
+      <h2>Yokai Vending Machine · iOS privacy policy</h2>
+      <h3>Data on your device</h3>
+      <p>To let you resume play, the app stores your Field Guide, in-game photos, items, recent visits and their times, settings and minigame records on your device. In-game snapshots use neither your device camera nor your photo library. Deleting the app may erase progress you haven’t backed up.</p>
+      <p>The app keeps your progress separate from web accounts. It does not send your records to the operator’s web game server, collect the web game’s usage analytics or track activity across other apps and websites for advertising.</p>
+      <h3>Game Center leaderboards</h3>
+      <p>You can play without connecting. If you choose to connect, the app uses the player identifier supplied by Apple to distinguish accounts and shows your display name. While connected, the app sends eligible results from newly completed minigames to Apple’s leaderboards. For the Field Guide, it sends only the number of species photographed, and only when you submit it. Past or restored records are never submitted automatically. Other players may see your display name and results on leaderboards.</p>
+      <h3>iCloud backups</h3>
+      <p>When you back up manually, enable automatic backups or confirm a restore, the app uses Apple’s saved games service to store your Field Guide, in-game photo references and counts, item quantities, recent visits, settings and personal records in iCloud. The app separates backups by player and stores a random installation identifier and an account matching value on this device for automatic backups. Turning off automatic backups in Settings preserves existing backups. Game Center and iCloud data are managed separately from your device records. The app has no controls to delete leaderboard entries or backups stored with Apple.</p>
+      <h3>Privacy questions</h3>
+      <p>The game operator receives support requests through Google’s Gmail and uses your email address, message and attachments to investigate and respond. Under the operator’s support policy, unnecessary material is deleted after the request, reply and any pending appeal are complete.</p>
+      <p>To request access, corrections or deletion of your support correspondence, email <a href="mailto:mirrorpi1999@gmail.com">mirrorpi1999@gmail.com</a>.</p>
+      <a href="#en">Back to support</a>
+    </article>
+  </section>
+</main>
+</body>
+</html>
